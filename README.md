@@ -59,8 +59,7 @@ Top and bottom views are not needed. Evaluation uses a centered 896 × 672 crop 
 
 DP5K-Disp is constructed from the original DP5K dataset introduced in *Learning to Synthesize Photorealistic Dual-pixel Images from RGBD Frames*, Feiran Li et al., ICCP 2023 ([paper](https://ieeexplore.ieee.org/document/10233839), [original code and dataset](https://github.com/feiran-l/Neural-Dual-Pixel-Simulator)). Please also cite the original dataset paper when using DP5K-Disp.
 
-**DP5K-Disp download:**
-<!-- Add the DP5K-Disp download URL here when available. -->
+**DP5K-Disp download:** [DP5K-Disp-Zhuofeng-Wu.tar (Dropbox)](https://www.dropbox.com/scl/fi/470xi7izm6vjsvyu13ls6/DP5K-Disp-Zhuofeng-Wu.tar?rlkey=w5c4i2z1o2zqx5uor6dg21hn7&st=81wba1yi&e=1&dl=0)
 
 Extract the supplied dataset package and pass its root using `--data-root`. The package contains the training and test inputs used by this implementation, with F/4 images from camera 0:
 
